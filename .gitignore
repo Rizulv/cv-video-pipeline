@@ -1,0 +1,75 @@
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+
+# Images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.svg
+*.webp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+pip-log.txt
+
+# Virtual environments
+venv/
+env/
+ENV/
+cvenv/
+yolovenv/
+
+# Model files (large)
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Output directories
+annotation_results*/
+health_outputs/
+results/
+runs/
+
+# Data directories
+rf_upload/
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# ByteTrack
+ByteTrack/
+
+# API Keys & Credentials
+*.env
+.env.local
+credentials.json
